@@ -123,7 +123,7 @@ GROUP BY s.[Customer ID], m.Max_InvoiceDate;
 - Top countries by revenue
 - Key business metrics
 
-![Overview Dashboard](images/overview_dashboard.png)
+![Overview Dashboard](images/Overview%20Dashboard.png)
 
 ### 🔹 Sales Performance Dashboard
 - Product contribution to revenue
@@ -132,7 +132,7 @@ GROUP BY s.[Customer ID], m.Max_InvoiceDate;
 - Orders distribution by country
 - Return rate analysis
 
-![Sales Dashboard](images/sales_dashboard.png)
+![Sales Dashboard](images/Sales%20Dashboard.png)
 
 ### 🔹 Customer Behavior Dashboard
 - Customer segmentation (RFM)
@@ -140,7 +140,7 @@ GROUP BY s.[Customer ID], m.Max_InvoiceDate;
 - Top customers
 - Customer growth over time
 
-![Customer Dashboard](images/customer_dashboard.png)
+![Customer Dashboard](images/Customer%20Dashboard.png)
 
 ---
 
@@ -192,7 +192,7 @@ Retail-Sales-Analysis/
 ## 🚀 How to Run
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/retail-sales-analysis
+git clone https://github.com/Mohamed934789/Online-Retail-Analysis
 
 # 2. Install required libraries
 pip install pandas matplotlib seaborn sqlalchemy pyodbc
